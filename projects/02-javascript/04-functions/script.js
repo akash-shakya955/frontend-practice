@@ -429,7 +429,7 @@ console.log(calculateSquare(7));
 console.log(calculateSquare(10));
 
 
-const addNums = 0;
+
 
 function findMax(...num){
 
